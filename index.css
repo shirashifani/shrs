@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Breadcrumb styles */
+.breadcrumb-enter {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.breadcrumb-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+.breadcrumb-exit {
+  opacity: 1;
+}
+
+.breadcrumb-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
